@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">One Piece Launcher</string>
+    <string name="section_tripulacion">Tripulación</string>
+    <string name="section_grand_line">Grand Line</string>
+    <string name="section_tesoros">Tesoros</string>
+    <string name="section_wanted">Wanted</string>
+    <string name="section_den_den">Den Den Mushi</string>
+    <string name="section_mapa">Mapa</string>
+    <string name="section_settings">Configuración</string>
+</resources>
